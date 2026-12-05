@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Build outputs; DMG/ZIP are published through GitHub Releases
+/DeskMate-macOS.*
+/macOS/build/
+/macOS/DeskMate.app/
+
+# Legacy Windows build (no source)
+/DersOdak.exe
+/DersOdak.ico
+/Kur-DersOdak.ps1
+/KUR-BANA-TIKLA.cmd
+/OKU-BENI.txt
+
+# Unused or superseded local files
+/macOS/OKU-BENI.txt
+/macOS/DersOdak.icns
+/macOS/DeskMateBlue.icns
+/macOS/merge-promotion.py
+
+# Finder/iCloud duplicate copies
+* 2
+* 2.*

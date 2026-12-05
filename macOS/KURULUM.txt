@@ -1,0 +1,24 @@
+DeskMate — macOS kurulumu
+
+1. DeskMate-macOS.dmg dosyasını aç.
+2. DeskMate simgesini yanındaki Applications (Uygulamalar) klasörüne sürükle.
+3. Finder → Uygulamalar → DeskMate üzerinden aç.
+4. Kurulumdan sonra Finder’dan DeskMate diskini çıkarabilirsin.
+
+İlk açılışta güvenlik uyarısı çıkarsa:
+Bu dağıtım Apple Developer ID ile imzalanmış ve noter onaylı değildir.
+Dosyayı güvendiğin kişiden aldığını doğruladıktan sonra, açmayı dene;
+Sistem Ayarları → Gizlilik ve Güvenlik bölümünde DeskMate için
+“Yine de Aç” (Open Anyway) seçeneği görünüyorsa onu kullan.
+Kurumsal Mac’lerde yönetici politikası buna izin vermeyebilir.
+Güvenlik ayarlarını genel olarak kapatman gerekmez.
+
+Uygulama Intel ve Apple Silicon Mac için hazırlanmıştır.
+Uygulama internet veya hesap gerektirmez.
+
+Bu kurulum paketi ders, not, veya çalışma kaydı içermez.
+Kayıtlar her kullanıcının Mac’inde ayrı tutulur:
+~/Library/Application Support/DersOdak
+Ayarlar’dan JSON yedeği dışa aktarabilir ve geri yükleyebilirsin.
+Güncellemede Uygulamalar’daki eski DeskMate’i yenisiyle değiştir;
+kayıt klasörünü silme. Güncellemeden önce yedek al.

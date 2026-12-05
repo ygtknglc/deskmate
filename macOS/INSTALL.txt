@@ -1,0 +1,19 @@
+DeskMate — installing on macOS
+
+1. Open DeskMate-macOS.dmg.
+2. Drag the DeskMate icon onto the Applications folder next to it.
+3. Open DeskMate from Finder → Applications.
+4. After installing, you can eject the DeskMate disk in Finder.
+
+If a security warning appears on first launch:
+This build is not signed with an Apple Developer ID and is not notarized.
+After confirming that you got the file from a source you trust, try to open it,
+then use "Open Anyway" in System Settings → Privacy & Security.
+You do not need to turn off any security settings in general.
+
+Works on Intel and Apple Silicon Macs. No internet or account needed.
+Your records are stored on your own Mac:
+~/Library/Application Support/DersOdak
+You can export and restore a JSON backup from Settings.
+When updating, replace the old DeskMate in Applications with the new one;
+do not delete the data folder. Back up before updating.
