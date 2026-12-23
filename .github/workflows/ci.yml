@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: macOS
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Interface tests
+        run: |
+          node tests/smoke.cjs
+          node tests/features.cjs
+      - name: Native tests
+        run: |
+          python3 tests/native-check.py
+          /tmp/DersOdak-NativeTests.app/Contents/MacOS/DersOdak
+      - name: Build the app
+        run: zsh build.command
