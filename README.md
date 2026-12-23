@@ -18,6 +18,7 @@ Data shown in the screenshots is sample data.
 - **Courses and deadlines:** midterms, finals, quizzes, projects and assignments, with reminders one day or two hours before.
 - **Calendar:** add an exam, deadline or study session to any day.
 - **Study timer:** 1–180 minutes, focus view, menu bar timer and a mini timer.
+- **Study plan:** for work due in the next three weeks, how many minutes a day to study. Each type has a fixed target (a final 10 hours, a midterm 7, a project 8, an assignment 3, a quiz 2), less what you studied for that course in the last two weeks.
 - **Statistics:** week, last 30 days, month and term, with charts in course colors.
 - **Class schedule and attendance:** record attendance and see how many absences you have left.
 - **Notes:** pinnable personal notes with weekly reminders.

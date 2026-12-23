@@ -18,6 +18,7 @@ Ekran görüntülerindeki veriler örnektir.
 - **Dersler ve teslimler:** vize, final, quiz, proje ve ödev kayıtları; bir gün veya iki saat önce hatırlatma.
 - **Takvim:** bir güne sınav, teslim veya çalışma kaydı ekleme.
 - **Ders çalışma sayacı:** 1–180 dakika, sade görünüm, menü çubuğu sayacı, sağ altta küçük sayaç.
+- **Çalışma planı:** önümüzdeki üç haftada teslim ya da sınav varsa günde kaç dakika çalışman gerektiğini gösterir. Her türün sabit bir hedefi vardır (final 10 saat, vize 7, proje 8, ödev 3, quiz 2); o derse son iki haftada çalıştığın süre düşülür.
 - **İstatistikler:** hafta, son 30 gün, ay ve dönem; ders renklerine göre grafikler.
 - **Ders programı ve devamsızlık:** katılım işaretleme ve kalan devamsızlık hakkı.
 - **Notlar:** sabitlenebilen kişisel notlar ve haftalık hatırlatmalar.
